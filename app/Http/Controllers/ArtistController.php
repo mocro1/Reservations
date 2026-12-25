@@ -92,17 +92,22 @@ class ArtistController extends Controller
     // 4. Rediriger vers la fiche de l'artiste
     return redirect()->route('artist.show', $artist->id);
     }
- 
+
     /**
-     * Remove the specified resource from storage.
+     * delete and remove
      */
-    public function destroy(string $id)
+      
+    public function destroy($id)
     {
         $artist = Artist::find($id);
- 
-        if($artist){
+
+        if($artist) {
             $artist->delete();
         }
+
         return redirect()->route('artist.index');
     }
+
+ 
+    
 }
