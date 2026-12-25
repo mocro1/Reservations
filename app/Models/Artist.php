@@ -12,6 +12,6 @@ class Artist extends Model
     protected $fillable = ['firstname', 'lastname'];
 
     protected $table = 'artists';
-
+    
     public $timestamps = false;
 }

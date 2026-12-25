@@ -25,13 +25,7 @@ class ArtistController extends Controller
      */
     public function create()
     {
-     if(Auth::user()== null){
-        return redirect()->route('login');
-     }
-     if(Auth::user()->role!='admin'){
-        return abort(403);
-     }
-        return view('artist.create');
+       return view('artist.create');
     }
  
     /**
